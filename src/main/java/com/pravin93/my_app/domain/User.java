@@ -6,7 +6,6 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 
-
 @Entity
 public class User {
 
@@ -20,6 +19,9 @@ public class User {
 
     @Column
     private String lastName;
+
+    @Column
+    private Integer age;
 
     public Long getId() {
         return id;
@@ -43,6 +45,14 @@ public class User {
 
     public void setLastName(final String lastName) {
         this.lastName = lastName;
+    }
+
+    public Integer getAge() {
+        return age;
+    }
+
+    public void setAge(final Integer age) {
+        this.age = age;
     }
 
 }
